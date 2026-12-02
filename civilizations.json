@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "worldStyle": "original_sandbox",
+  "realms": [
+    {
+      "dimension": "minecraft:overworld",
+      "civilizations": [
+        {"id": "cindercrest", "name": "Cindercrest", "ruler": "Queen Seraphine", "theme": "crimson stone, copper roofs, mountain citadel"},
+        {"id": "verdant_reach", "name": "Verdant Reach", "ruler": "King Rowan", "theme": "green valleys, timber halls, river markets"},
+        {"id": "duskhaven", "name": "Duskhaven", "ruler": "Duke Vaelor", "theme": "dark slate, lantern roads, coastal towers"}
+      ]
+    },
+    {
+      "dimension": "minecraft:the_nether",
+      "civilizations": [
+        {"id": "ashen_dominion", "name": "Ashen Dominion", "ruler": "Regent Veyra", "theme": "basalt halls, crimson banners, fortress terraces"}
+      ]
+    },
+    {
+      "dimension": "minecraft:the_end",
+      "civilizations": [
+        {"id": "astral_court", "name": "Astral Court", "ruler": "Oracle Caelis", "theme": "end-stone observatories, violet glass, suspended bridges"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "world_generation": {
+    "mode": "new_world",
+    "overworld_civilizations": 3,
+    "generate_capitals": false,
+    "inspiration_only": ["distinctive medieval capitals", "trade towns", "royal keeps", "frontier forts"]
+  },
+  "realms": [
+    {
+      "id": "cindercrest_crown",
+      "dimension": "minecraft:overworld",
+      "name": "Cindercrest Crown",
+      "ruler_title": "King",
+      "ruler_name": "Alden",
+      "personality": "proud, strategic, protective",
+      "ai_tier": "advanced",
+      "color": "crimson"
+    },
+    {
+      "id": "verdant_reach",
+      "dimension": "minecraft:overworld",
+      "name": "Verdant Reach",
+      "ruler_title": "Queen",
+      "ruler_name": "Elowen",
+      "personality": "diplomatic, patient, ambitious",
+      "ai_tier": "advanced",
+      "color": "green"
+    },
+    {
+      "id": "duskhaven_union",
+      "dimension": "minecraft:overworld",
+      "name": "Duskhaven Union",
+      "ruler_title": "High Chancellor",
+      "ruler_name": "Marek",
+      "personality": "pragmatic, suspicious, inventive",
+      "ai_tier": "advanced",
+      "color": "violet"
+    },
+    {
+      "id": "ashen_throne",
+      "dimension": "minecraft:the_nether",
+      "name": "The Ashen Throne",
+      "ruler_title": "Overlord",
+      "ruler_name": "Varkhaz",
+      "personality": "unyielding, calculating, expansionist",
+      "ai_tier": "advanced",
+      "color": "dark_red"
+    },
+    {
+      "id": "astral_court",
+      "dimension": "minecraft:the_end",
+      "name": "The Astral Court",
+      "ruler_title": "Sovereign",
+      "ruler_name": "Seraphel",
+      "personality": "enigmatic, patient, isolationist",
+      "ai_tier": "advanced",
+      "color": "purple"
+    }
+  ],
+  "ordinary_npc_ai": "lightweight",
+  "leaders_ai": "advanced",
+  "player_role": "independent_adventurer",
+  "episode_scenario_is_optional": true
+}

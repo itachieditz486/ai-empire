@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ai_empires",
+  "version": "${version}",
+  "name": "AI Empires SMP",
+  "description": "A singleplayer-first civilization simulation with natural chat, persistent chronicles and diplomacy.",
+  "authors": ["TheSilentDemon"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.thesilentdemon.aiempires.AiEmpiresMod"],
+    "client": ["com.thesilentdemon.aiempires.client.AiEmpiresClient"]
+  },
+  "suggests": {
+    "vexbot": ">=3.1.15"
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
